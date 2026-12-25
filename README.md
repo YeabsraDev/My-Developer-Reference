@@ -13,6 +13,10 @@ Documentation about Git commands, version control, GitHub workflows, and reposit
 
 - [Git & GitHub Reference](git-github/git-github-reference.md) — A beginner-friendly reference covering essential Git commands, their usage, examples, common errors, and practice exercises.
 
+
+- [GitHub AI README Writer Guide](git-github/github-ai-readme-writer-guide.md) — A reusable AI prompt that guides you through collecting project details, asking focused questions, and generating consistent, well-structured README files using a fixed layout.
+
+
 </details>
 
 <details>
