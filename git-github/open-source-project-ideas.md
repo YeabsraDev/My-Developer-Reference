@@ -25,7 +25,6 @@ A personal collection of open-source project ideas to build, practice new skills
 ### 2. Modern Interactive Kids' Learning Suite (GCompris & Sebran Alternative)
 
 
-* **Repository:** *Planned — Separate Repository (`YeabsraDev/kids-learning-suite`)*
 * **Overview:** A modern, colorful, offline-capable educational game suite for children (ages 2–10) inspired by classic suites like **GCompris** and **Sebran's ABC**, upgraded with smooth animations, modern UI/UX, voice feedback, and multilingual support (including Amharic and English).
 
 #### 🎯 Why Build This?
