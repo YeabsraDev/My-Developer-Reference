@@ -16,7 +16,7 @@ Documentation about Git commands, version control, GitHub workflows, and reposit
 
 - [GitHub AI README Writer Guide](git-github/github-ai-readme-writer-guide.md) — A reusable AI prompt that guides you through collecting project details, asking focused questions, and generating consistent, well-structured README files using a fixed layout.
 
-- [Open-Source Project Ideas](project-ideas/open-source-project-ideas.md) — A personal collection of open-source project ideas, core features, and planned tech stacks for future builds and coding practice.
+- [Open-Source Project Ideas](git-github/open-source-project-ideas.md) — A personal collection of open-source project ideas, core features, and planned tech stacks for future builds and coding practice.
 
 
 </details>
